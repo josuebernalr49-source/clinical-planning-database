@@ -1,0 +1,4 @@
+scenario,sort_order,is_base,description
+Pessimistic,1,false,"Enrollment 20% slower, more drop-outs, pipeline studies three months late"
+Conservative,2,true,Real enrollment pace of the last six months; pipeline studies on schedule
+Optimistic,3,false,"Enrollment 25% faster, fewer drop-outs, pipeline studies on schedule and over-enrolling"

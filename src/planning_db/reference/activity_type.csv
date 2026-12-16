@@ -1,0 +1,6 @@
+activity_type,defines_subject,description
+Scheduled visit,true,On-site visit defined by the protocol
+Phone contact,true,Remote contact defined by the protocol
+Unscheduled visit,true,On-site visit outside the protocol calendar
+Adverse event,false,Follow-up of an adverse event; never makes somebody a subject
+Data query,false,"Question from the sponsor about the data; office work, no contact with the subject"

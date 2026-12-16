@@ -1,0 +1,157 @@
+activity_id,study_code,activity_name,activity_type,milestone,cohort,day_offset,window_days,repeat_every_days,repeat_count,base_price_usd,base_variable_cost_usd,time_profile
+1,ATLAS-301,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+2,ATLAS-301,Screening,Scheduled visit,Follow-up,,-9,5,,1,290,110.2,screening
+3,ATLAS-301,Visit 1 Day 0,Scheduled visit,First Activity,,0,0,,1,360,122.4,dosing_visit
+4,ATLAS-301,Phone Contact Day 7,Phone contact,Follow-up,,7,2,,1,18,1.8,phone_call
+5,ATLAS-301,Weekly Symptom Call,Phone contact,Follow-up,,14,3,7,24,11,1.1,phone_call
+6,ATLAS-301,Visit 2 Day 28,Scheduled visit,Follow-up,,28,7,,1,290,98.6,dosing_visit
+7,ATLAS-301,Visit 3 Day 180,Scheduled visit,Follow-up,,180,14,,1,250,85.0,followup_visit
+8,ATLAS-301,Biweekly Symptom Call,Phone contact,Follow-up,,189,3,14,12,13,1.3,phone_call
+9,ATLAS-301,Visit 4 Day 365,Scheduled visit,Last Activity,,365,21,,1,300,102.0,last_visit
+10,ATLAS-301,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,260,78.0,last_visit
+11,ATLAS-301,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+12,ATLAS-301,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+13,ATLAS-301,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+14,ATLAS-301,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+15,BOREAL-102,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+16,BOREAL-102,Screening,Scheduled visit,Follow-up,,-9,5,,1,420,159.6,screening
+17,BOREAL-102,Day 0 Dosing,Scheduled visit,First Activity,,0,0,,1,680,231.2,dosing_visit
+18,BOREAL-102,Diary Call,Phone contact,Follow-up,,2,1,3,9,16,1.6,phone_call
+19,BOREAL-102,Day 7 Visit,Scheduled visit,Follow-up,,7,3,,1,410,139.4,followup_visit
+20,BOREAL-102,Day 14 Visit,Scheduled visit,Follow-up,,14,3,,1,410,139.4,followup_visit
+21,BOREAL-102,Day 28 Visit,Scheduled visit,Follow-up,,28,3,,1,410,139.4,followup_visit
+22,BOREAL-102,Day 90 Visit,Scheduled visit,Follow-up,,90,7,,1,390,132.6,followup_visit
+23,BOREAL-102,Day 180 Visit,Scheduled visit,Last Activity,,180,10,,1,430,146.2,last_visit
+24,BOREAL-102,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,380,114.0,last_visit
+25,BOREAL-102,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+26,BOREAL-102,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+27,BOREAL-102,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+28,BOREAL-102,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+29,CORAL-205,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+30,CORAL-205,Screening,Scheduled visit,Follow-up,,-9,5,,1,310,117.8,screening
+31,CORAL-205,Maternal Visit 1,Scheduled visit,Follow-up,Maternal,0,0,,1,370,125.8,dosing_visit
+32,CORAL-205,Maternal Monthly Contact,Phone contact,Follow-up,Maternal,30,3,30,3,18,1.8,phone_call
+33,CORAL-205,Maternal Delivery Contact,Phone contact,Follow-up,Maternal,,3,,1,25,2.5,phone_call
+34,CORAL-205,Maternal Postpartum Visit,Scheduled visit,Follow-up,Maternal,,7,,1,240,81.6,followup_visit
+35,CORAL-205,Infant Visit 1 (Birth),Scheduled visit,First Activity,Infant,0,0,,1,340,115.6,infant_visit
+36,CORAL-205,Infant Weekly Contact,Phone contact,Follow-up,Infant,7,3,7,26,12,1.2,phone_call
+37,CORAL-205,Infant Visit Month 2,Scheduled visit,Follow-up,Infant,60,10,,1,290,98.6,infant_visit
+38,CORAL-205,Infant Visit Month 6,Scheduled visit,Follow-up,Infant,180,14,,1,290,98.6,infant_visit
+39,CORAL-205,Infant Monthly Contact,Phone contact,Follow-up,Infant,210,3,30,5,16,1.6,phone_call
+40,CORAL-205,Infant Visit Month 12,Scheduled visit,Last Activity,Infant,365,21,,1,320,108.8,infant_visit
+41,CORAL-205,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,280,84.0,last_visit
+42,CORAL-205,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+43,CORAL-205,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+44,CORAL-205,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+45,CORAL-205,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+46,DUNE-110,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+47,DUNE-110,Screening,Scheduled visit,Follow-up,,-9,5,,1,270,102.6,screening
+48,DUNE-110,Day 0,Scheduled visit,First Activity,,0,0,,1,330,112.2,dosing_visit
+49,DUNE-110,Weekly Contact,Phone contact,Follow-up,,7,3,7,25,10,1.0,phone_call
+50,DUNE-110,Day 30,Scheduled visit,Follow-up,,30,7,,1,230,78.2,followup_visit
+51,DUNE-110,Day 90,Scheduled visit,Follow-up,,90,10,,1,230,78.2,followup_visit
+52,DUNE-110,Day 180,Scheduled visit,Follow-up,,180,14,,1,230,78.2,followup_visit
+53,DUNE-110,Monthly Contact,Phone contact,Follow-up,,210,3,30,11,15,1.5,phone_call
+54,DUNE-110,Day 365,Scheduled visit,Follow-up,,365,21,,1,230,78.2,followup_visit
+55,DUNE-110,Day 540,Scheduled visit,Last Activity,,540,21,,1,270,91.8,last_visit
+56,DUNE-110,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,230,69.0,last_visit
+57,DUNE-110,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+58,DUNE-110,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+59,DUNE-110,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+60,DUNE-110,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+61,EMBER-404,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+62,EMBER-404,Screening,Scheduled visit,Follow-up,,-9,5,,1,120,45.6,screening
+63,EMBER-404,Enrollment Visit,Scheduled visit,First Activity,,0,0,,1,140,47.6,single_visit
+64,EMBER-404,Weekly Contact,Phone contact,Follow-up,,7,3,7,103,6.5,0.65,weekly_contact
+65,EMBER-404,Closeout Visit,Scheduled visit,Last Activity,,730,30,,1,130,44.2,single_visit
+66,EMBER-404,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,110,33.0,last_visit
+67,EMBER-404,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+68,EMBER-404,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+69,EMBER-404,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+70,EMBER-404,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+71,FJORD-220,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+72,FJORD-220,Screening,Scheduled visit,Follow-up,,-9,5,,1,330,125.4,screening
+73,FJORD-220,Visit 1 Day 0,Scheduled visit,First Activity,,0,0,,1,400,136.0,dosing_visit
+74,FJORD-220,Weekly Symptom Call,Phone contact,Follow-up,,7,3,7,12,12,1.2,phone_call
+75,FJORD-220,Monthly Contact,Phone contact,Follow-up,,105,3,30,20,17,1.7,phone_call
+76,FJORD-220,Visit Month 3,Scheduled visit,Follow-up,,91,10,,1,280,95.2,followup_visit
+77,FJORD-220,Visit Month 6,Scheduled visit,Follow-up,,182,14,,1,280,95.2,followup_visit
+78,FJORD-220,Visit Month 12,Scheduled visit,Follow-up,,365,21,,1,280,95.2,followup_visit
+79,FJORD-220,Visit Month 24,Scheduled visit,Last Activity,,730,30,,1,340,115.6,last_visit
+80,FJORD-220,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,290,87.0,last_visit
+81,FJORD-220,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+82,FJORD-220,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+83,FJORD-220,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+84,FJORD-220,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+85,GLACIER-150,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+86,GLACIER-150,Screening,Scheduled visit,Follow-up,,-9,5,,1,300,114.0,screening
+87,GLACIER-150,Day 0,Scheduled visit,First Activity,,0,0,,1,390,132.6,dosing_visit
+88,GLACIER-150,Monthly Contact,Phone contact,Follow-up,,30,3,30,11,16,1.6,phone_call
+89,GLACIER-150,Month 6,Scheduled visit,Follow-up,,182,14,,1,270,91.8,followup_visit
+90,GLACIER-150,Month 12,Scheduled visit,Last Activity,,365,21,,1,310,105.4,last_visit
+91,GLACIER-150,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,270,81.0,last_visit
+92,GLACIER-150,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+93,GLACIER-150,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+94,GLACIER-150,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+95,GLACIER-150,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+96,HARBOR-330,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+97,HARBOR-330,Screening,Scheduled visit,Follow-up,,-9,5,,1,300,114.0,screening
+98,HARBOR-330,Day 0,Scheduled visit,First Activity,,0,0,,1,370,125.8,dosing_visit
+99,HARBOR-330,Biweekly Contact,Phone contact,Follow-up,,14,3,14,51,13,1.3,phone_call
+100,HARBOR-330,Month 3,Scheduled visit,Follow-up,,91,10,,1,260,88.4,followup_visit
+101,HARBOR-330,Month 6,Scheduled visit,Follow-up,,182,14,,1,260,88.4,followup_visit
+102,HARBOR-330,Month 12,Scheduled visit,Follow-up,,365,21,,1,260,88.4,followup_visit
+103,HARBOR-330,Month 24,Scheduled visit,Last Activity,,730,30,,1,310,105.4,last_visit
+104,HARBOR-330,Extension Day 1,Scheduled visit,Follow-up,Extension,740,7,,1,330,112.2,dosing_visit
+105,HARBOR-330,Extension Monthly Contact,Phone contact,Follow-up,Extension,770,3,30,11,17,1.7,phone_call
+106,HARBOR-330,Extension Month 6,Scheduled visit,Follow-up,Extension,922,14,,1,270,91.8,followup_visit
+107,HARBOR-330,Extension End,Scheduled visit,Follow-up,Extension,1100,21,,1,320,108.8,last_visit
+108,HARBOR-330,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,260,78.0,last_visit
+109,HARBOR-330,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+110,HARBOR-330,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+111,HARBOR-330,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+112,HARBOR-330,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+113,IRIS-012,Pre-screening Call,Phone contact,Follow-up,,-7,3,,1,8,0.8,prescreen_call
+114,IRIS-012,Sample Collection,Scheduled visit,First Activity,,0,0,,1,95,32.3,single_visit
+115,IRIS-012,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+116,JUNIPER-500,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+117,JUNIPER-500,Screening,Scheduled visit,Follow-up,,-9,5,,1,320,121.6,screening
+118,JUNIPER-500,Day 0,Scheduled visit,First Activity,,0,0,,1,390,132.6,dosing_visit
+119,JUNIPER-500,Biweekly Contact,Phone contact,Follow-up,,14,3,14,77,13,1.3,phone_call
+120,JUNIPER-500,Month 6,Scheduled visit,Follow-up,,182,14,,1,285,96.9,followup_visit
+121,JUNIPER-500,Month 12,Scheduled visit,Follow-up,,365,21,,1,285,96.9,followup_visit
+122,JUNIPER-500,Month 24,Scheduled visit,Follow-up,,730,30,,1,285,96.9,followup_visit
+123,JUNIPER-500,Month 36,Scheduled visit,Last Activity,,1095,30,,1,345,117.3,last_visit
+124,JUNIPER-500,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,290,87.0,last_visit
+125,JUNIPER-500,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+126,JUNIPER-500,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+127,JUNIPER-500,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+128,JUNIPER-500,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+129,KESTREL-207,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+130,KESTREL-207,Screening,Scheduled visit,Follow-up,,-9,5,,1,280,106.4,screening
+131,KESTREL-207,Day 0,Scheduled visit,Follow-up,,0,0,,1,340,115.6,dosing_visit
+132,KESTREL-207,Biweekly Contact,Phone contact,Follow-up,,14,3,14,25,13,1.3,phone_call
+133,KESTREL-207,Month 1,Scheduled visit,Follow-up,,30,5,,1,240,81.6,followup_visit
+134,KESTREL-207,Month 3,Scheduled visit,Follow-up,,91,10,,1,240,81.6,followup_visit
+135,KESTREL-207,Month 6,Scheduled visit,Follow-up,,182,14,,1,240,81.6,followup_visit
+136,KESTREL-207,Month 12,Scheduled visit,Last Activity,,365,21,,1,290,98.6,last_visit
+137,KESTREL-207,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,240,72.0,last_visit
+138,KESTREL-207,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+139,KESTREL-207,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+140,KESTREL-207,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+141,KESTREL-207,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+142,LUMEN-118,Pre-screening Call,Phone contact,Follow-up,,-21,7,,1,12,1.2,prescreen_call
+143,LUMEN-118,Screening,Scheduled visit,Follow-up,,-9,5,,1,305,115.9,screening
+144,LUMEN-118,Day 0,Scheduled visit,First Activity,,0,0,,1,375,127.5,dosing_visit
+145,LUMEN-118,Weekly Diary Call,Phone contact,Follow-up,,7,3,7,77,11,1.1,phone_call
+146,LUMEN-118,Month 1,Scheduled visit,Follow-up,,30,5,,1,265,90.1,followup_visit
+147,LUMEN-118,Month 6,Scheduled visit,Follow-up,,182,14,,1,265,90.1,followup_visit
+148,LUMEN-118,Month 12,Scheduled visit,Follow-up,,365,21,,1,265,90.1,followup_visit
+149,LUMEN-118,Month 18,Scheduled visit,Last Activity,,547,21,,1,315,107.1,last_visit
+150,LUMEN-118,Early Termination Visit,Scheduled visit,Early Termination,,,,,1,260,78.0,last_visit
+151,LUMEN-118,Unscheduled Visit,Unscheduled visit,Follow-up,,,,,1,150,45,unscheduled_visit
+152,LUMEN-118,Adverse Event,Adverse event,Follow-up,,,,,1,60,12,adverse_event
+153,LUMEN-118,Serious Adverse Event,Adverse event,Follow-up,,,,,1,180,36,serious_adverse_event
+154,LUMEN-118,Data Query,Data query,Follow-up,,,,,1,0,0,data_query
+155,LUMEN-118 Substudy,Substudy Visit A,Scheduled visit,Follow-up,,45,10,,1,190,64.6,followup_visit
+156,LUMEN-118 Substudy,Substudy Visit B,Scheduled visit,Follow-up,,225,14,,1,190,64.6,followup_visit

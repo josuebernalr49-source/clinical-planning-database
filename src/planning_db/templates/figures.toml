@@ -1,0 +1,27 @@
+# Texts of the static figures.
+
+[en]
+order_book = "With today's studies, 2028 is {fall:pct0} smaller than 2026"
+size = "Size of 2026: {size:money}"
+executed = "Executed"
+backlog = "Planned: running studies"
+pipeline = "Planned: studies not started"
+revenue_bridge = "2026 missed its budget because the work did not happen"
+hockey_stick = "{study}: every plan promised to catch up"
+subjects = "Subjects per month"
+planned = "Pace that the plan needed"
+real = "Real pace"
+capacity_2027 = "2027: people missing (+) and free (−), full-time equivalents"
+
+[es]
+order_book = "Con los estudios de hoy, 2028 es {fall:pct0} más pequeño que 2026"
+size = "Tamaño de 2026: {size:money}"
+executed = "Ejecutado"
+backlog = "Planeado: estudios en marcha"
+pipeline = "Planeado: estudios sin empezar"
+revenue_bridge = "2026 no llegó al presupuesto porque el trabajo no ocurrió"
+hockey_stick = "{study}: cada plan prometió ponerse al día"
+subjects = "Sujetos por mes"
+planned = "Ritmo que exigía el plan"
+real = "Ritmo real"
+capacity_2027 = "2027: gente que falta (+) y gente libre (−), tiempos completos"

@@ -1,0 +1,136 @@
+# The hidden truth of the simulation.
+#
+# Nothing in this file is stored in the database: the SQL questions have to discover it from the
+# appointment log, and tests/test_findings.py checks that they do. Change a value here, rebuild,
+# and the answers move with it.
+
+[appointments]
+cancelled = 0.03            # share of appointments cancelled before they happen
+rebooked_visit = 0.88       # missed or cancelled visits that get a second date
+rebooked_call = 0.55        # missed calls that are tried again
+call_no_show_factor = 0.7   # a call is missed less often than a visit
+late_start = 0.04           # work done a day or two after the booked date
+
+[no_show]                   # visits missed, before the weekday and season effects
+ALB = 0.055
+BRS = 0.115
+CMB = 0.080
+DUN = 0.050
+
+[no_show_weekday]           # Monday .. Friday
+factors = [1.45, 0.90, 0.80, 0.85, 1.10]
+
+[crf_lag_days]              # average days from the visit to the case report form
+ALB = 3.2
+BRS = 4.5
+CMB = 9.5
+DUN = 4.0
+
+[crf_never_entered]         # share of visits whose form was forgotten: the old tail of the backlog
+ALB = 0.002
+BRS = 0.003
+CMB = 0.012
+DUN = 0.002
+
+[queries_per_visit]         # questions from the sponsor about the data of each visit
+ALB = 0.35
+BRS = 0.45
+CMB = 0.95
+DUN = 0.40
+
+[season]                    # enrollment by calendar month (January .. December)
+factors = [0.85, 1.00, 1.05, 0.90, 1.05, 1.05, 1.05, 1.10, 1.10, 1.10, 1.00, 0.60]
+
+[pace]                      # real enrollment / contracted enrollment (1.0 when missing)
+"ATLAS-301/ALB" = 0.99
+"ATLAS-301/BRS" = 0.91
+"CORAL-205/ALB" = 0.96
+"CORAL-205/CMB" = 0.82
+"DUNE-110/DUN" = 0.98
+"LUMEN-118/ALB" = 0.74
+
+[studies.default]
+dropout_per_month = 0.010
+screen_failure = 0.17
+prescreen_failure = 0.12
+adverse_events_per_month = 0.05
+serious_events_per_month = 0.004
+unscheduled_per_month = 0.025
+early_termination_visit = 0.65   # withdrawals that come back for the closing visit
+last_visit_not_recorded = 0.02
+
+[studies."ATLAS-301"]
+screen_failure = 0.19
+dropout_per_month = { "Adults 18-64" = 0.017, "Adults 65+" = 0.006 }
+
+[studies."BOREAL-102"]
+screen_failure = 0.35
+adverse_events_per_month = 0.30
+
+[studies."CORAL-205"]
+screen_failure = 0.12
+dropout_per_month = { "Infant" = 0.011 }
+mothers_without_infant = 0.05
+unscheduled_per_month = 0.05
+
+[studies."DUNE-110"]
+last_visit_not_recorded = 0.25   # finished study that still shows "Enrolled" subjects
+
+[studies."EMBER-404"]
+screen_failure = 0.05
+prescreen_failure = 0.08
+dropout_per_month = 0.009
+adverse_events_per_month = 0.004
+serious_events_per_month = 0.0005
+unscheduled_per_month = 0.012
+
+[studies."HARBOR-330"]
+dropout_per_month = 0.008
+extension_share = 0.60
+
+[studies."IRIS-012"]
+screen_failure = 0.0
+prescreen_failure = 0.10
+dropout_per_month = 0.0
+adverse_events_per_month = 0.0
+serious_events_per_month = 0.0
+unscheduled_per_month = 0.0
+
+[studies."KESTREL-207"]
+dropout_per_month = 0.012
+paused_on = "2025-07-15"
+
+[studies."LUMEN-118"]
+screen_failure = 0.24
+substudy_share = 0.30
+
+[prices]
+escalator = 0.03            # contract prices grow 3% every January ...
+variable_cost_growth = 0.05 # ... supplies and stipends grow 5% ...
+wage_growth = 0.06          # ... and salaries 6%: the margin of the same visit shrinks
+site_factor = { ALB = 1.00, BRS = 1.05, CMB = 0.92, DUN = 1.08, EVA = 1.05 }
+wage_factor = { ALB = 1.00, BRS = 1.15, CMB = 0.90, DUN = 1.25, EVA = 1.20 }
+
+[time]                      # minutes per activity, relative to the time profile
+site_factor = { ALB = 1.00, BRS = 1.05, CMB = 1.15, DUN = 1.10, EVA = 1.20 }
+phase_factor = { "Phase 1" = 1.35, "Phase 2" = 1.05, "Phase 3" = 1.00, "Observational" = 0.90 }
+
+[staffing]
+target_utilization = 0.82
+fte_step = 0.5
+minimum_team = { PI = 0.5, NURSE = 0.5, COORD = 0.5 }   # an open site never goes below this
+new_site_team = { PI = 0.5, SUBI = 0.5, NURSE = 1.0, COORD = 1.0 }
+
+# Gaps left on purpose: work that is executed but nobody priced, or nobody timed.
+[[missing_price]]
+study = "LUMEN-118 Substudy"
+activity = "Substudy Visit B"
+
+[[missing_price]]
+study = "CORAL-205"
+activity = "Unscheduled Visit"
+site = "CMB"
+
+[[missing_time]]
+study = "HARBOR-330"
+activity = "Extension Month 6"

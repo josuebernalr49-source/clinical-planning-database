@@ -1,0 +1,96 @@
+# Texts of the budget workbook.
+
+[en]
+file = "Planning budget 2027"
+sheets = ["Budget", "Staffing", "Year 2026", "Findings", "Data", "FTE"]
+total = "Total"
+
+title = "2027 budget"
+subtitle = "Contoso Clinical Network · US dollars · data up to {cutoff} · invented data"
+scenario = "Scenario"
+hint = "← Choose a scenario: the Budget and Staffing sheets follow it"
+result = "Result"
+columns = ["2025", "2026 estimate", "2027 budget", "Change", "Change %"]
+lines = ["Activities", "Revenue", "Variable costs", "Labor", "Contribution margin", "Margin %"]
+estimate = "2026 estimate = January to November executed + December planned in the scenario."
+labor = "Labor = cost of the hours that the work needs. Idle hours are on the Staffing sheet."
+scenarios = "The three scenarios, 2027"
+scenario_columns = ["Revenue", "Backlog", "Pipeline", "Margin", "Margin %", "People needed"]
+breakdown = ["2026 estimate", "2027 budget", "Change", "Margin 2027", "Margin %"]
+by_study = "By study"
+by_site = "By site"
+by_month = "By month"
+chart_month = "Revenue by month (US dollars)"
+chart_study = "Revenue by study (US dollars)"
+
+staffing = "People and work in 2027"
+staffing_hint = "Full-time equivalents. Positive = people missing; negative = people free."
+heat = "Gap by site and month"
+average = "Average"
+by_job = "By job, average of the year"
+job_columns = ["Needed", "Available", "Gap", "Use of the team"]
+decisions = "Decisions for gaps of three months or more ({scenario} scenario)"
+decision_columns = [
+  "Site", "Job", "From", "To", "Average gap", "People needed", "Decision", "New cost 2027",
+]
+
+year = "What happened in 2026"
+bridge = "From the budget to the real revenue, January to November 2026"
+bridge_columns = ["Step", "Amount", "% of budget"]
+bridge_check = "Budget + steps − actual (must be 0)"
+pace = "LUMEN-118: subjects per month that each plan promised, and the real pace"
+pace_columns = ["Plan", "Planned pace", "Real pace"]
+method = "Error of the 2026 budget (WAPE) with the old and the new method"
+method_columns = ["Study", "Contract pace", "Run rate"]
+
+findings = "What the data says"
+findings_columns = ["Number", "Finding", "Question that proves it"]
+
+[es]
+file = "Presupuesto de planeación 2027"
+sheets = ["Presupuesto", "Personal", "Año 2026", "Hallazgos", "Datos", "FTE"]
+total = "Total"
+
+title = "Presupuesto 2027"
+subtitle = "Contoso Clinical Network · dólares · datos hasta {cutoff} · datos inventados"
+scenario = "Escenario"
+hint = "← Elige un escenario: las hojas Presupuesto y Personal lo siguen"
+result = "Resultado"
+columns = ["2025", "Estimado 2026", "Presupuesto 2027", "Cambio", "Cambio %"]
+lines = [
+  "Actividades", "Ingreso", "Costos variables", "Mano de obra", "Margen de contribución", "Margen %",
+]
+estimate = "Estimado 2026 = enero a noviembre ejecutado + diciembre planeado en el escenario."
+labor = "Mano de obra = costo de las horas que exige el trabajo. Las horas libres están en Personal."
+scenarios = "Los tres escenarios, 2027"
+scenario_columns = ["Ingreso", "Backlog", "Pipeline", "Margen", "Margen %", "Personas necesarias"]
+breakdown = ["Estimado 2026", "Presupuesto 2027", "Cambio", "Margen 2027", "Margen %"]
+by_study = "Por estudio"
+by_site = "Por centro"
+by_month = "Por mes"
+chart_month = "Ingreso por mes (dólares)"
+chart_study = "Ingreso por estudio (dólares)"
+
+staffing = "Personas y trabajo en 2027"
+staffing_hint = "Equivalentes de tiempo completo. Positivo = falta gente; negativo = gente libre."
+heat = "Brecha por centro y mes"
+average = "Promedio"
+by_job = "Por cargo, promedio del año"
+job_columns = ["Necesario", "Disponible", "Brecha", "Uso del equipo"]
+decisions = "Decisiones para brechas de tres meses o más (escenario {scenario})"
+decision_columns = [
+  "Centro", "Cargo", "Desde", "Hasta", "Brecha promedio", "Personas necesarias", "Decisión",
+  "Costo nuevo 2027",
+]
+
+year = "Qué pasó en 2026"
+bridge = "Del presupuesto al ingreso real, enero a noviembre de 2026"
+bridge_columns = ["Paso", "Valor", "% del presupuesto"]
+bridge_check = "Presupuesto + pasos − real (debe dar 0)"
+pace = "LUMEN-118: sujetos por mes que prometió cada plan y ritmo real"
+pace_columns = ["Plan", "Ritmo planeado", "Ritmo real"]
+method = "Error del presupuesto 2026 (WAPE) con el método viejo y el nuevo"
+method_columns = ["Estudio", "Ritmo del contrato", "Ritmo real"]
+
+findings = "Qué dicen los datos"
+findings_columns = ["Cifra", "Hallazgo", "Pregunta que lo demuestra"]

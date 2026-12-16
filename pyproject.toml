@@ -1,0 +1,84 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "clinical-planning-database"
+version = "1.0.0"
+description = "A synthetic planning database for a clinical research network, and the SQL that turns it into a budget and a staffing plan."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Josue Bernal" }]
+keywords = [
+  "business-planning",
+  "fp-and-a",
+  "sql",
+  "duckdb",
+  "synthetic-data",
+  "data-modeling",
+  "clinical-operations",
+  "budgeting",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: SQL",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Database",
+]
+dependencies = [
+  "duckdb>=1.2",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+  "xlsxwriter>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff==0.17.7", "openpyxl>=3.1"]
+notebook = ["nbconvert>=7.0", "ipykernel>=6.0"]
+holidays = ["holidays>=0.60"]
+
+[project.scripts]
+planning-db = "planning_db.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/josuebernalr49-source/clinical-planning-database"
+Documentation = "https://github.com/josuebernalr49-source/clinical-planning-database/tree/main/docs"
+Issues = "https://github.com/josuebernalr49-source/clinical-planning-database/issues"
+Changelog = "https://github.com/josuebernalr49-source/clinical-planning-database/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/planning_db"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PT", "PIE", "RUF", "N"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"
+
+[tool.coverage.run]
+source_pkgs = ["planning_db"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 95
+exclude_also = ["if __name__ == .__main__.:", "raise NotImplementedError"]

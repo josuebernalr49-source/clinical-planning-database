@@ -1,0 +1,58 @@
+name: Release
+
+# A tag such as v1.0.0 publishes the database, the Parquet files and the Excel budgets.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    name: Data and budget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: The tag is the version of the package
+        run: test "$GITHUB_REF_NAME" = "v$(planning-db --version)"
+      - name: Build and check the database
+        run: |
+          planning-db build
+          planning-db check
+      - name: Write the files
+        run: |
+          mkdir -p release
+          planning-db export parquet --out output/parquet
+          planning-db case --out output/case
+          planning-db case --out output/case --lang es
+          cp output/case/*.xlsx release/
+          (cd output && zip -9 ../release/planning-duckdb.zip planning.duckdb)
+          (cd output/parquet && zip -0 ../../release/planning-parquet.zip ./*.parquet)
+          ls -l release
+      - name: Write the notes from the changelog
+        run: |
+          cp .github/release-files.md notes.md
+          awk -v version="${GITHUB_REF_NAME#v}" '
+            /^## \[/ { printing = index($0, "[" version "]") > 0; next }
+            !printing { next }
+            /^  / { sub(/^ +/, " "); printf "%s", $0; next }  # a release keeps every line break
+            { printf "\n%s", $0 }
+            END { print "" }
+          ' CHANGELOG.md > changes.md
+          grep -q "^- " changes.md
+          cat changes.md >> notes.md
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release/* \
+            --title "$GITHUB_REF_NAME" --notes-file notes.md --verify-tag

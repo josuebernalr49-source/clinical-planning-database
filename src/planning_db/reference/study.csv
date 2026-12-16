@@ -1,0 +1,14 @@
+study_code,protocol_code,sponsor_id,design,phase,therapeutic_area,status,enrollment_unit,parent_study
+ATLAS-301,P-0042,SP-01,"Adult vaccine, Phase 3",Phase 3,Respiratory vaccines,Backlog,Subject,
+BOREAL-102,P-0017,SP-02,"Vaccine, Phase 1",Phase 1,Respiratory vaccines,Finished,Subject,
+CORAL-205,P-0205,SP-02,"Maternal immunization, Phase 3",Phase 3,Maternal & infant health,Backlog,Mother-infant pair,
+DUNE-110,P-0110,SP-05,Phase 2,Phase 2,Infectious diseases,Finished,Subject,
+EMBER-404,P-0404,SP-04,Observational surveillance cohort (weekly remote contacts),Observational,Epidemiology,Backlog,Subject,
+FJORD-220,P-0220,SP-01,Phase 3,Phase 3,Respiratory vaccines,Pipeline,Subject,
+GLACIER-150,P-0150,SP-05,Phase 2,Phase 2,Infectious diseases,Cancelled,Subject,
+HARBOR-330,P-0330,SP-03,Phase 3 with open-label extension,Phase 3,Infectious diseases,Backlog,Subject,
+IRIS-012,P-0012,SP-04,Single-visit epidemiology study,Observational,Epidemiology,Finished,Subject,
+JUNIPER-500,P-0500,SP-02,Phase 3,Phase 3,Maternal & infant health,Pipeline,Subject,
+KESTREL-207,P-0207,SP-05,Phase 2,Phase 2,Infectious diseases,Paused,Subject,
+LUMEN-118,P-0118,SP-03,Phase 3,Phase 3,Respiratory vaccines,Backlog,Subject,
+LUMEN-118 Substudy,P-0118-S,SP-03,Sub-study of LUMEN-118 (shares its subjects),Phase 3,Respiratory vaccines,Backlog,Subject,LUMEN-118

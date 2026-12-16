@@ -1,0 +1,166 @@
+# What the data says, in words. The numbers come from planning_db/findings.py; the format after the
+# colon is one of: money, pct0, pct1, n0, n1, month, name (a value of the database, translated).
+
+[revenue_bridge.en]
+headline = "{rate:pct1}"
+text = """\
+Up to {cutoff:month}, revenue is {gap:money} below the budget. {volume:pct0} of the gap is work that \
+did not happen, not prices; {study} alone explains {blame:pct0} of the missing activities."""
+
+[revenue_bridge.es]
+headline = "{rate:pct1}"
+text = """\
+Hasta {cutoff:month}, el ingreso va {gap:money} por debajo del presupuesto. El {volume:pct0} de la \
+brecha es trabajo que no ocurrió, no precios; solo {study} explica el {blame:pct0} de las actividades \
+faltantes."""
+
+[method_backtest.en]
+headline = "{old:pct1} → {new:pct1}"
+text = """\
+The 2026 budget assumed that every study would catch up, and missed by {old:pct1}. Made again with the \
+real pace and only the data of that day, it misses by {new:pct1}. That is why the 2027 budget changed \
+its method."""
+
+[method_backtest.es]
+headline = "{old:pct1} → {new:pct1}"
+text = """\
+El presupuesto 2026 supuso que cada estudio se pondría al día y falló por {old:pct1}. Rehecho con el \
+ritmo real y solo con los datos de ese día, falla por {new:pct1}. Por eso el presupuesto 2027 cambió \
+de método."""
+
+[budget_2027.en]
+headline = "{middle:money}"
+text = """\
+The 2027 budget is {middle:money} of revenue, with a range from {low:money} to {high:money}. It is \
+{drop:pct0} less than 2025, and {pipeline:pct0} of it depends on studies that have not started."""
+
+[budget_2027.es]
+headline = "{middle:money}"
+text = """\
+El presupuesto 2027 es de {middle:money} de ingreso, con un rango de {low:money} a {high:money}. Es \
+{drop:pct0} menos que 2025, y el {pipeline:pct0} depende de estudios que no han empezado."""
+
+[scenario_drivers.en]
+headline = "{share:pct0}"
+text = """\
+{share:pct0} of the distance between the pessimistic and the optimistic 2027 comes from one study, \
+{study}, which has not started yet. Its start date deserves a weekly follow-up."""
+
+[scenario_drivers.es]
+headline = "{share:pct0}"
+text = """\
+El {share:pct0} de la distancia entre el 2027 pesimista y el optimista viene de un solo estudio, \
+{study}, que aún no empieza. Su fecha de inicio merece seguimiento semanal."""
+
+[order_book.en]
+headline = "{change:pct0}"
+text = """\
+With the studies of today, 2028 brings {next_fall:pct0} less revenue than 2026, and 2029 \
+{later_fall:pct0} less. Keeping the size of 2026 takes {next_missing:money} of new work for 2028 and \
+{later_missing:money} for 2029."""
+
+[order_book.es]
+headline = "{change:pct0}"
+text = """\
+Con los estudios de hoy, 2028 trae {next_fall:pct0} menos ingreso que 2026, y 2029, {later_fall:pct0} \
+menos. Conservar el tamaño de 2026 exige {next_missing:money} de trabajo nuevo para 2028 y \
+{later_missing:money} para 2029."""
+
+[enrollment_deadlines.en]
+headline = "{late:n0} of {contracts:n0}"
+text = """\
+At the pace of the last six months, {late:n0} of {contracts:n0} open contracts miss their enrollment \
+date. The worst is {worst}, {months:n0} months late."""
+
+[enrollment_deadlines.es]
+headline = "{late:n0} de {contracts:n0}"
+text = """\
+Al ritmo de los últimos seis meses, {late:n0} de {contracts:n0} contratos abiertos no cumplen su fecha \
+de enrolamiento. El peor es {worst}, con {months:n0} meses de retraso."""
+
+[margin_squeeze.en]
+headline = "{first:pct1} → {last:pct1}"
+text = """\
+The same basket of work left {first:pct1} of margin in 2024 and will leave {last:pct1} in 2027: prices \
+grow {prices:pct0} a year, supplies {supplies:pct0} and salaries {salaries:pct0}."""
+
+[margin_squeeze.es]
+headline = "{first:pct1} → {last:pct1}"
+text = """\
+La misma canasta de trabajo dejó {first:pct1} de margen en 2024 y dejará {last:pct1} en 2027: los \
+precios suben {prices:pct0} al año, los insumos {supplies:pct0} y los salarios {salaries:pct0}."""
+
+[hiring_plan.en]
+headline = "{needed:n1} → {hired:n1} FTE"
+text = """\
+The growing sites are short of {needed:n1} full-time people in 2027 while {site} has {free:n1} free. \
+Data entry and calls can be done from {site}, so the plan only hires {hired:n1} ({cost:money} in the \
+year)."""
+
+[hiring_plan.es]
+headline = "{needed:n1} → {hired:n1} FTE"
+text = """\
+A los centros que crecen les faltan {needed:n1} personas de tiempo completo en 2027 mientras {site} \
+tiene {free:n1} libres. La digitación y las llamadas se pueden hacer desde {site}: solo hay que \
+contratar {hired:n1} ({cost:money} en el año)."""
+
+[idle_capacity.en]
+headline = "{idle:money}"
+text = """\
+If nobody acts, {idle:money} of the 2027 payroll ({share:pct0}) pays hours with no work behind them, and \
+{part:money} of it is at {site}. Not replacing the people who leave there is the first decision to \
+take."""
+
+[idle_capacity.es]
+headline = "{idle:money}"
+text = """\
+Si nadie actúa, {idle:money} de la nómina 2027 ({share:pct0}) paga horas sin trabajo detrás, y \
+{part:money} son de {site}. No reemplazar a quien se vaya de ahí es la primera decisión."""
+
+[blind_spots.en]
+headline = "{lost:money}"
+text = """\
+{unpriced:n0} executed visits have no price: about {lost:money} that nobody invoiced. Another \
+{untimed:n0} have no time standard: {hours:n0} hours that no staffing plan can see."""
+
+[blind_spots.es]
+headline = "{lost:money}"
+text = """\
+{unpriced:n0} visitas ejecutadas no tienen precio: cerca de {lost:money} que nadie facturó. Otras \
+{untimed:n0} no tienen tiempo estándar: {hours:n0} horas que ningún plan de personal ve."""
+
+[cancelled_study.en]
+headline = "{overstated:pct1}"
+text = """\
+{study} was cancelled in October and stayed in the optimistic plan. Left there, it would overstate 2027 \
+by {amount:money} ({overstated:pct1})."""
+
+[cancelled_study.es]
+headline = "{overstated:pct1}"
+text = """\
+{study} se canceló en octubre y siguió en el plan optimista. De quedarse ahí, inflaría 2027 en \
+{amount:money} ({overstated:pct1})."""
+
+[no_shows.en]
+headline = "{monday:pct1}"
+text = """\
+At {site}, {monday:pct1} of the follow-up visits booked on a Monday are missed; the network average is \
+{average:pct1}. A call on Friday is the first thing to try."""
+
+[no_shows.es]
+headline = "{monday:pct1}"
+text = """\
+En {site} se pierde el {monday:pct1} de las visitas de seguimiento agendadas un lunes; el promedio de \
+la red es {average:pct1}. Llamar el viernes es lo primero que hay que probar."""
+
+[crf_backlog.en]
+headline = "{slow_days:n0} days"
+text = """\
+{slow} needs {slow_days:n0} days to type in a visit; {fast} needs {fast_days:n0}. {old:n0} forms are \
+more than 30 days old."""
+
+[crf_backlog.es]
+headline = "{slow_days:n0} días"
+text = """\
+{slow} tarda {slow_days:n0} días en digitar una visita; {fast}, {fast_days:n0}. Hay {old:n0} \
+formularios con más de 30 días."""

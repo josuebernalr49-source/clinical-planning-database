@@ -1,0 +1,42 @@
+# Texts of the generated documentation and of the blocks that `planning-db docs` writes in the READMEs.
+
+[dictionary]
+intro = """\
+The tables hold the facts and enforce their keys. The views of the `mart` schema hold the business \
+rules, so every report starts from the same definitions. The same descriptions are inside the database \
+(`COMMENT ON`): any SQL client shows them."""
+self_references = """\
+The study of a sub-study (`study.parent_study`) and the mother of an infant \
+(`subject.mother_subject_id`) point to their own table."""
+
+[questions]
+intro = """\
+Each question is one SQL file in [src/planning_db/sql/questions](../src/planning_db/sql/questions). \
+Run one with `planning-db ask 13`, or change it and run it in the \
+[web explorer](https://josuebernalr49-source.github.io/clinical-planning-database/)."""
+
+[quality]
+intro = """\
+Each check is a query that returns the rows that break a rule. An error stops the build. A warning is a \
+gap left in the data on purpose, so there is something to find."""
+outro = """\
+The keys, the references and the allowed values are not in this list because the database itself \
+rejects any row that breaks them."""
+
+[size]
+en = """\
+**{rows:n0} rows** in {tables} tables and {views} views: {people:n0} people contacted, {subjects:n0} \
+subjects in a study, {appointments:n0} appointments and {plan:n0} plan rows. {questions} business \
+questions and {checks} data checks, all in SQL."""
+es = """\
+**{rows:n0} filas** en {tables} tablas y {views} vistas: {people:n0} personas contactadas, \
+{subjects:n0} sujetos en un estudio, {appointments:n0} citas y {plan:n0} filas de planes. {questions} \
+preguntas de negocio y {checks} controles de datos, todo en SQL."""
+
+[findings]
+en = "| Number | What it means | Query |"
+es = "| Cifra | Qué significa | Consulta |"
+
+[truth]
+en = "| Hidden in the simulation | True value | Found by the SQL | Query |"
+es = "| Escondido en la simulación | Valor real | Encontrado por el SQL | Consulta |"

@@ -1,0 +1,8 @@
+status,is_executed,is_future,source_label,description
+CRF entered,true,false,Digitado CRF,Performed and entered in the case report form
+Closed,true,false,Cerrada,Performed; the case report form is still pending
+Scheduled,false,true,Programada,Booked
+Confirmed,false,true,Confirmada,Booked and confirmed with the subject
+In consultation,false,false,En consulta,Happening when the data was extracted
+Cancelled,false,false,Cancelada,Cancelled before it happened
+No show,false,false,No asistio,The subject did not attend or did not answer

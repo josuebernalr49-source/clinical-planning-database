@@ -1,0 +1,13 @@
+subject_id,study_code,site_code,location_id,cohort,sex,age_group,state,mother_subject_id,registered_on
+ATL-ALB-00001,ATLAS-301,ALB,ALB-2,Adults 18-64,M,18-39,Screen failure,,2023-01-31
+ATL-ALB-00002,ATLAS-301,ALB,ALB-1,Adults 18-64,M,18-39,Screen failure,,2023-01-31
+ATL-ALB-00003,ATLAS-301,ALB,ALB-2,Adults 18-64,M,40-64,Completed,,2023-02-08
+ATL-ALB-00004,ATLAS-301,ALB,ALB-2,Adults 65+,M,65-74,Completed,,2023-02-08
+ATL-ALB-00005,ATLAS-301,ALB,ALB-1,Adults 65+,F,75+,Completed,,2023-02-09
+ATL-ALB-00006,ATLAS-301,ALB,ALB-2,Adults 18-64,M,18-39,Pre-screened,,2023-02-09
+ATL-ALB-00007,ATLAS-301,ALB,ALB-2,Adults 18-64,F,40-64,Withdrawn,,2023-02-13
+ATL-ALB-00008,ATLAS-301,ALB,ALB-1,Adults 65+,M,65-74,Completed,,2023-02-13
+ATL-ALB-00009,ATLAS-301,ALB,ALB-2,Adults 65+,M,65-74,Completed,,2023-02-13
+ATL-ALB-00010,ATLAS-301,ALB,ALB-1,Adults 65+,F,65-74,Screen failure,,2023-02-13
+ATL-ALB-00011,ATLAS-301,ALB,ALB-1,Adults 18-64,M,18-39,Completed,,2023-02-14
+ATL-ALB-00012,ATLAS-301,ALB,ALB-1,Adults 65+,F,75+,Completed,,2023-02-14

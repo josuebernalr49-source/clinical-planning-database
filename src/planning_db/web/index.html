@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clinical planning database</title>
+    <meta
+      name="description"
+      content="A complete, invented planning database for a network of clinical research sites. Read the findings, edit the SQL and run it in your browser."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23257de0'/%3E%3Cpath d='M8 22V14M16 22V9M24 22v-5' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/plotly.js-cartesian-dist-min@4.3.1/plotly-cartesian.min.js"
+      integrity="sha384-v9gcNMwUAQQhlenhmVPSkBjeStRIBlz9QEsgvn2IzbcBf1SdzYriUGo07s3aA7iv"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div class="top-text">
+        <h1 data-i18n="title">Clinical planning database</h1>
+        <p class="lead" data-i18n="lead"></p>
+        <p class="stats" id="stats"></p>
+      </div>
+      <div class="top-tools">
+        <div class="toggle" role="group" aria-label="Language / Idioma">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a
+          class="button"
+          href="https://github.com/josuebernalr49-source/clinical-planning-database"
+          data-i18n="source"
+          >Source code</a
+        >
+      </div>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+    <main id="main" tabindex="-1"><p class="loading">…</p></main>
+
+    <footer>
+      <p data-i18n="footer"></p>
+      <p id="engine" role="status" aria-live="polite"></p>
+    </footer>
+  </body>
+</html>

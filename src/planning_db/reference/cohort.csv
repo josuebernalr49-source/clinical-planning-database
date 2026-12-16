@@ -1,0 +1,17 @@
+study_code,cohort,enrollment_share
+ATLAS-301,Adults 18-64,0.6
+ATLAS-301,Adults 65+,0.4
+BOREAL-102,Cohort 1,1
+CORAL-205,Maternal,0.5
+CORAL-205,Infant,0.5
+DUNE-110,Cohort 1,1
+EMBER-404,Cohort A,1
+FJORD-220,Cohort 1,1
+GLACIER-150,Cohort 1,1
+HARBOR-330,Main,0.4
+HARBOR-330,Extension,0.6
+IRIS-012,Cohort 1,1
+JUNIPER-500,Cohort 1,1
+KESTREL-207,Cohort 1,1
+LUMEN-118,Cohort 1,1
+LUMEN-118 Substudy,Cohort 1,1

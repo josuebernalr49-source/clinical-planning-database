@@ -1,0 +1,6 @@
+site_code,site_name,country_code,country_name,opened_on,status,workday_hours,exit_report_lag_months
+ALB,Alba Research Center,MX,Mexico,2018-05-01,Active,8,1
+BRS,Brisa Clinical Unit,CR,Costa Rica,2019-02-01,Active,8,0
+CMB,Cumbre Clinical Institute,PE,Peru,2019-09-01,Active,8,0
+DUN,Duna Health Center,CL,Chile,2022-03-01,Active,8,0
+EVA,Eva Clinical Site,UY,Uruguay,2027-01-04,New,8,0

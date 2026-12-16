@@ -1,0 +1,61 @@
+# What the simulation hides, in words. `format` writes the planted value and the one the SQL found.
+
+[no_show_site]
+format = "{value:n1}×"
+en = "Visits missed at BRS, compared with ALB"
+es = "Visitas perdidas en BRS, comparadas con ALB"
+
+[no_show_monday]
+format = "{value:n1}×"
+en = "Visits missed on Mondays, compared with Tuesday to Thursday"
+es = "Visitas perdidas los lunes, comparadas con martes a jueves"
+
+[dropout_younger]
+format = "{value:pct1}"
+en = "Adults 18-64 who leave ATLAS-301 each month"
+es = "Adultos de 18 a 64 años que dejan ATLAS-301 cada mes"
+
+[dropout_older]
+format = "{value:pct1}"
+en = "Adults 65+ who leave ATLAS-301 each month"
+es = "Adultos de 65 años o más que dejan ATLAS-301 cada mes"
+
+[screen_failure]
+format = "{value:pct0}"
+en = "People who fail the screening of LUMEN-118"
+es = "Personas que no pasan la selección de LUMEN-118"
+
+[pace]
+format = "{value:pct0}"
+en = "Real enrollment of LUMEN-118, as a share of its contract"
+es = "Enrolamiento real de LUMEN-118, como parte de su contrato"
+
+[slowest_forms]
+format = "{value}"
+en = "Site that takes longest to type in its forms"
+es = "Centro que más tarda en digitar sus formularios"
+
+[prices]
+format = "{value:pct1}"
+en = "Yearly growth of prices"
+es = "Aumento anual de los precios"
+
+[supplies]
+format = "{value:pct1}"
+en = "Yearly growth of supplies and stipends"
+es = "Aumento anual de insumos y auxilios"
+
+[salaries]
+format = "{value:pct1}"
+en = "Yearly growth of salaries"
+es = "Aumento anual de los salarios"
+
+[unpriced]
+format = "{value}"
+en = "Activities that nobody priced"
+es = "Actividades que nadie valorizó"
+
+[untimed]
+format = "{value}"
+en = "Activities that nobody timed"
+es = "Actividades que nadie midió"

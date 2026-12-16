@@ -1,0 +1,8 @@
+version_id,version_type,published_on,first_month,last_month,enrollment_method,assumed_price_growth,is_current,description
+BUD-2025,Budget,2024-11-20,2025-01-01,2025-12-01,Contract pace,0.050,false,Budget 2025. Assumes every study enrolls at its contracted pace
+BUD-2026,Budget,2025-11-20,2026-01-01,2026-12-01,Contract pace,0.050,false,Budget 2026. Same method; assumes a 5% price increase
+BT-2026,Backtest,2025-11-20,2026-01-01,2026-12-01,Run rate,0.030,false,Budget 2026 made again with the run-rate method and only the data of that day
+RF-2026-03,Reforecast,2026-03-20,2026-04-01,2026-12-01,Contract pace,0.030,false,First reforecast of 2026. Missing subjects are pushed into the remaining months
+RF-2026-06,Reforecast,2026-06-19,2026-07-01,2026-12-01,Contract pace,0.030,false,Second reforecast of 2026
+RF-2026-09,Reforecast,2026-09-18,2026-10-01,2026-12-01,Contract pace,0.030,false,Third reforecast of 2026
+BUD-2027,Budget,2026-12-10,2026-12-01,2031-12-01,Run rate,0.030,true,Budget 2027 and five-year plan. Open studies follow their real enrollment pace

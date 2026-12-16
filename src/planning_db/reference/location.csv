@@ -1,0 +1,8 @@
+location_id,site_code,location_name,location_type,visit_share
+ALB-1,ALB,ALB Centro,Clinic,0.65
+ALB-2,ALB,ALB Norte,Clinic,0.35
+BRS-1,BRS,BRS Principal,Clinic,1
+CMB-1,CMB,CMB Central,Clinic,0.7
+CMB-2,CMB,CMB Movil,Mobile unit,0.3
+DUN-1,DUN,DUN Central,Clinic,1
+EVA-1,EVA,EVA Central,Clinic,1

@@ -1,0 +1,9 @@
+role_id,role_name,role_group,works_remotely,sort_order,base_monthly_cost_usd
+PI,Principal Investigator,Medical,false,1,5200
+SUBI,Sub-Investigator,Medical,false,2,3400
+NURSE,Study Nurse,Clinical,false,3,1700
+COORD,Study Coordinator,Operations,false,4,1900
+PHARM,Pharmacist,Clinical,false,5,2000
+LAB,Lab Technician,Clinical,false,6,1500
+DATA,Data Entry Specialist,Operations,true,7,1200
+CALL,Call Center Agent,Operations,true,8,1000

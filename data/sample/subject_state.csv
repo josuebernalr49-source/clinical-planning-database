@@ -1,0 +1,7 @@
+state,counts_as_active,source_label,description
+Enrolled,true,Enrolado,In the study
+Completed,true,Completado,Finished the protocol
+Withdrawn,true,Abandono,Left before the end
+Screened,false,Screened,"Passed the first call, waiting for Day 0"
+Screen failure,false,Screening Failure,Did not meet the criteria at screening
+Pre-screened,false,Falla de Pre-Seleccion,Only a pre-screening call

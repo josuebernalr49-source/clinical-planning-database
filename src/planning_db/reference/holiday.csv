@@ -1,0 +1,596 @@
+country_code,holiday_date,holiday_name
+CL,2021-01-01,New Year's Day
+CL,2021-04-02,Good Friday
+CL,2021-04-03,Holy Saturday
+CL,2021-05-01,Labor Day
+CL,2021-05-21,Navy Day
+CL,2021-06-21,National Indigenous Peoples Day
+CL,2021-06-28,Saint Peter and Saint Paul's Day
+CL,2021-07-16,Our Lady of Mount Carmel
+CL,2021-08-15,Assumption Day
+CL,2021-09-17,National Holiday
+CL,2021-09-18,Independence Day
+CL,2021-09-19,Army Day
+CL,2021-10-11,Meeting of Two Worlds' Day
+CL,2021-10-31,Reformation Day
+CL,2021-11-01,All Saints' Day
+CL,2021-12-08,Immaculate Conception
+CL,2021-12-25,Christmas Day
+CL,2022-01-01,New Year's Day
+CL,2022-04-15,Good Friday
+CL,2022-04-16,Holy Saturday
+CL,2022-05-01,Labor Day
+CL,2022-05-21,Navy Day
+CL,2022-06-21,National Indigenous Peoples Day
+CL,2022-06-27,Saint Peter and Saint Paul's Day
+CL,2022-07-16,Our Lady of Mount Carmel
+CL,2022-08-15,Assumption Day
+CL,2022-09-16,National Holiday
+CL,2022-09-18,Independence Day
+CL,2022-09-19,Army Day
+CL,2022-10-10,Meeting of Two Worlds' Day
+CL,2022-10-31,Reformation Day
+CL,2022-11-01,All Saints' Day
+CL,2022-12-08,Immaculate Conception
+CL,2022-12-25,Christmas Day
+CL,2023-01-01,New Year's Day
+CL,2023-01-02,National Holiday
+CL,2023-04-07,Good Friday
+CL,2023-04-08,Holy Saturday
+CL,2023-05-01,Labor Day
+CL,2023-05-21,Navy Day
+CL,2023-06-21,National Indigenous Peoples Day
+CL,2023-06-26,Saint Peter and Saint Paul's Day
+CL,2023-07-16,Our Lady of Mount Carmel
+CL,2023-08-15,Assumption Day
+CL,2023-09-18,Independence Day
+CL,2023-09-19,Army Day
+CL,2023-10-09,Meeting of Two Worlds' Day
+CL,2023-10-27,Reformation Day
+CL,2023-11-01,All Saints' Day
+CL,2023-12-08,Immaculate Conception
+CL,2023-12-25,Christmas Day
+CL,2024-01-01,New Year's Day
+CL,2024-03-29,Good Friday
+CL,2024-03-30,Holy Saturday
+CL,2024-05-01,Labor Day
+CL,2024-05-21,Navy Day
+CL,2024-06-20,National Indigenous Peoples Day
+CL,2024-06-29,Saint Peter and Saint Paul's Day
+CL,2024-07-16,Our Lady of Mount Carmel
+CL,2024-08-15,Assumption Day
+CL,2024-09-18,Independence Day
+CL,2024-09-19,Army Day
+CL,2024-09-20,National Holiday
+CL,2024-10-12,Meeting of Two Worlds' Day
+CL,2024-10-31,Reformation Day
+CL,2024-11-01,All Saints' Day
+CL,2024-12-08,Immaculate Conception
+CL,2024-12-25,Christmas Day
+CL,2025-01-01,New Year's Day
+CL,2025-04-18,Good Friday
+CL,2025-04-19,Holy Saturday
+CL,2025-05-01,Labor Day
+CL,2025-05-21,Navy Day
+CL,2025-06-20,National Indigenous Peoples Day
+CL,2025-06-29,Saint Peter and Saint Paul's Day
+CL,2025-07-16,Our Lady of Mount Carmel
+CL,2025-08-15,Assumption Day
+CL,2025-09-18,Independence Day
+CL,2025-09-19,Army Day
+CL,2025-10-12,Meeting of Two Worlds' Day
+CL,2025-10-31,Reformation Day
+CL,2025-11-01,All Saints' Day
+CL,2025-12-08,Immaculate Conception
+CL,2025-12-25,Christmas Day
+CL,2026-01-01,New Year's Day
+CL,2026-04-03,Good Friday
+CL,2026-04-04,Holy Saturday
+CL,2026-05-01,Labor Day
+CL,2026-05-21,Navy Day
+CL,2026-06-21,National Indigenous Peoples Day
+CL,2026-06-29,Saint Peter and Saint Paul's Day
+CL,2026-07-16,Our Lady of Mount Carmel
+CL,2026-08-15,Assumption Day
+CL,2026-09-18,Independence Day
+CL,2026-09-19,Army Day
+CL,2026-10-12,Meeting of Two Worlds' Day
+CL,2026-10-31,Reformation Day
+CL,2026-11-01,All Saints' Day
+CL,2026-12-08,Immaculate Conception
+CL,2026-12-25,Christmas Day
+CL,2027-01-01,New Year's Day
+CL,2027-03-26,Good Friday
+CL,2027-03-27,Holy Saturday
+CL,2027-05-01,Labor Day
+CL,2027-05-21,Navy Day
+CL,2027-06-21,National Indigenous Peoples Day
+CL,2027-06-28,Saint Peter and Saint Paul's Day
+CL,2027-07-16,Our Lady of Mount Carmel
+CL,2027-08-15,Assumption Day
+CL,2027-09-17,National Holiday
+CL,2027-09-18,Independence Day
+CL,2027-09-19,Army Day
+CL,2027-10-11,Meeting of Two Worlds' Day
+CL,2027-10-31,Reformation Day
+CL,2027-11-01,All Saints' Day
+CL,2027-12-08,Immaculate Conception
+CL,2027-12-25,Christmas Day
+CL,2028-01-01,New Year's Day
+CL,2028-04-14,Good Friday
+CL,2028-04-15,Holy Saturday
+CL,2028-05-01,Labor Day
+CL,2028-05-21,Navy Day
+CL,2028-06-20,National Indigenous Peoples Day
+CL,2028-06-26,Saint Peter and Saint Paul's Day
+CL,2028-07-16,Our Lady of Mount Carmel
+CL,2028-08-15,Assumption Day
+CL,2028-09-18,Independence Day
+CL,2028-09-19,Army Day
+CL,2028-10-09,Meeting of Two Worlds' Day
+CL,2028-10-27,Reformation Day
+CL,2028-11-01,All Saints' Day
+CL,2028-12-08,Immaculate Conception
+CL,2028-12-25,Christmas Day
+CL,2029-01-01,New Year's Day
+CL,2029-03-30,Good Friday
+CL,2029-03-31,Holy Saturday
+CL,2029-05-01,Labor Day
+CL,2029-05-21,Navy Day
+CL,2029-06-20,National Indigenous Peoples Day
+CL,2029-07-02,Saint Peter and Saint Paul's Day
+CL,2029-07-16,Our Lady of Mount Carmel
+CL,2029-08-15,Assumption Day
+CL,2029-09-17,National Holiday
+CL,2029-09-18,Independence Day
+CL,2029-09-19,Army Day
+CL,2029-10-15,Meeting of Two Worlds' Day
+CL,2029-11-01,All Saints' Day
+CL,2029-11-02,Reformation Day
+CL,2029-12-08,Immaculate Conception
+CL,2029-12-25,Christmas Day
+CL,2030-01-01,New Year's Day
+CL,2030-04-19,Good Friday
+CL,2030-04-20,Holy Saturday
+CL,2030-05-01,Labor Day
+CL,2030-05-21,Navy Day
+CL,2030-06-21,National Indigenous Peoples Day
+CL,2030-06-29,Saint Peter and Saint Paul's Day
+CL,2030-07-16,Our Lady of Mount Carmel
+CL,2030-08-15,Assumption Day
+CL,2030-09-18,Independence Day
+CL,2030-09-19,Army Day
+CL,2030-09-20,National Holiday
+CL,2030-10-12,Meeting of Two Worlds' Day
+CL,2030-10-31,Reformation Day
+CL,2030-11-01,All Saints' Day
+CL,2030-12-08,Immaculate Conception
+CL,2030-12-25,Christmas Day
+CL,2031-01-01,New Year's Day
+CL,2031-04-11,Good Friday
+CL,2031-04-12,Holy Saturday
+CL,2031-05-01,Labor Day
+CL,2031-05-21,Navy Day
+CL,2031-06-21,National Indigenous Peoples Day
+CL,2031-06-29,Saint Peter and Saint Paul's Day
+CL,2031-07-16,Our Lady of Mount Carmel
+CL,2031-08-15,Assumption Day
+CL,2031-09-18,Independence Day
+CL,2031-09-19,Army Day
+CL,2031-10-12,Meeting of Two Worlds' Day
+CL,2031-10-31,Reformation Day
+CL,2031-11-01,All Saints' Day
+CL,2031-12-08,Immaculate Conception
+CL,2031-12-25,Christmas Day
+CR,2021-01-01,New Year's Day
+CR,2021-04-01,Maundy Thursday
+CR,2021-04-02,Good Friday
+CR,2021-04-11,Juan Santamaría Day
+CR,2021-05-03,International Labor Day (observed)
+CR,2021-07-26,Annexation of the Party of Nicoya to Costa Rica (observed)
+CR,2021-08-15,Mother's Day
+CR,2021-09-13,Independence Day (observed)
+CR,2021-12-25,Christmas Day
+CR,2022-01-01,New Year's Day
+CR,2022-04-11,Juan Santamaría Day
+CR,2022-04-14,Maundy Thursday
+CR,2022-04-15,Good Friday
+CR,2022-05-01,International Labor Day
+CR,2022-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2022-08-15,Mother's Day
+CR,2022-09-19,Independence Day (observed)
+CR,2022-12-25,Christmas Day
+CR,2023-01-01,New Year's Day
+CR,2023-04-06,Maundy Thursday
+CR,2023-04-07,Good Friday
+CR,2023-04-10,Juan Santamaría Day (observed)
+CR,2023-05-01,International Labor Day
+CR,2023-07-24,Annexation of the Party of Nicoya to Costa Rica (observed)
+CR,2023-08-14,Mother's Day (observed)
+CR,2023-09-15,Independence Day
+CR,2023-12-25,Christmas Day
+CR,2024-01-01,New Year's Day
+CR,2024-03-28,Maundy Thursday
+CR,2024-03-29,Good Friday
+CR,2024-04-15,Juan Santamaría Day (observed)
+CR,2024-05-01,International Labor Day
+CR,2024-07-29,Annexation of the Party of Nicoya to Costa Rica (observed)
+CR,2024-08-19,Mother's Day (observed)
+CR,2024-09-15,Independence Day
+CR,2024-12-25,Christmas Day
+CR,2025-01-01,New Year's Day
+CR,2025-04-11,Juan Santamaría Day
+CR,2025-04-17,Maundy Thursday
+CR,2025-04-18,Good Friday
+CR,2025-05-01,International Labor Day
+CR,2025-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2025-08-15,Mother's Day
+CR,2025-09-15,Independence Day
+CR,2025-12-25,Christmas Day
+CR,2026-01-01,New Year's Day
+CR,2026-04-02,Maundy Thursday
+CR,2026-04-03,Good Friday
+CR,2026-04-11,Juan Santamaría Day
+CR,2026-05-01,International Labor Day
+CR,2026-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2026-08-15,Mother's Day
+CR,2026-09-15,Independence Day
+CR,2026-12-25,Christmas Day
+CR,2027-01-01,New Year's Day
+CR,2027-03-25,Maundy Thursday
+CR,2027-03-26,Good Friday
+CR,2027-04-11,Juan Santamaría Day
+CR,2027-05-01,International Labor Day
+CR,2027-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2027-08-15,Mother's Day
+CR,2027-09-15,Independence Day
+CR,2027-12-25,Christmas Day
+CR,2028-01-01,New Year's Day
+CR,2028-04-11,Juan Santamaría Day
+CR,2028-04-13,Maundy Thursday
+CR,2028-04-14,Good Friday
+CR,2028-05-01,International Labor Day
+CR,2028-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2028-08-15,Mother's Day
+CR,2028-09-15,Independence Day
+CR,2028-12-25,Christmas Day
+CR,2029-01-01,New Year's Day
+CR,2029-03-29,Maundy Thursday
+CR,2029-03-30,Good Friday
+CR,2029-04-11,Juan Santamaría Day
+CR,2029-05-01,International Labor Day
+CR,2029-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2029-08-15,Mother's Day
+CR,2029-09-15,Independence Day
+CR,2029-12-25,Christmas Day
+CR,2030-01-01,New Year's Day
+CR,2030-04-11,Juan Santamaría Day
+CR,2030-04-18,Maundy Thursday
+CR,2030-04-19,Good Friday
+CR,2030-05-01,International Labor Day
+CR,2030-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2030-08-15,Mother's Day
+CR,2030-09-15,Independence Day
+CR,2030-12-25,Christmas Day
+CR,2031-01-01,New Year's Day
+CR,2031-04-10,Maundy Thursday
+CR,2031-04-11,Good Friday; Juan Santamaría Day
+CR,2031-05-01,International Labor Day
+CR,2031-07-25,Annexation of the Party of Nicoya to Costa Rica
+CR,2031-08-15,Mother's Day
+CR,2031-09-15,Independence Day
+CR,2031-12-25,Christmas Day
+MX,2021-01-01,New Year's Day
+MX,2021-02-01,Constitution Day
+MX,2021-03-15,Benito Juárez's birthday
+MX,2021-05-01,Labor Day
+MX,2021-09-16,Independence Day
+MX,2021-11-15,Revolution Day
+MX,2021-12-25,Christmas Day
+MX,2022-01-01,New Year's Day
+MX,2022-02-07,Constitution Day
+MX,2022-03-21,Benito Juárez's birthday
+MX,2022-05-01,Labor Day
+MX,2022-09-16,Independence Day
+MX,2022-11-21,Revolution Day
+MX,2022-12-25,Christmas Day
+MX,2023-01-01,New Year's Day
+MX,2023-02-06,Constitution Day
+MX,2023-03-20,Benito Juárez's birthday
+MX,2023-05-01,Labor Day
+MX,2023-09-16,Independence Day
+MX,2023-11-20,Revolution Day
+MX,2023-12-25,Christmas Day
+MX,2024-01-01,New Year's Day
+MX,2024-02-05,Constitution Day
+MX,2024-03-18,Benito Juárez's birthday
+MX,2024-05-01,Labor Day
+MX,2024-09-16,Independence Day
+MX,2024-10-01,Change of Federal Government
+MX,2024-11-18,Revolution Day
+MX,2024-12-25,Christmas Day
+MX,2025-01-01,New Year's Day
+MX,2025-02-03,Constitution Day
+MX,2025-03-17,Benito Juárez's birthday
+MX,2025-05-01,Labor Day
+MX,2025-09-16,Independence Day
+MX,2025-11-17,Revolution Day
+MX,2025-12-25,Christmas Day
+MX,2026-01-01,New Year's Day
+MX,2026-02-02,Constitution Day
+MX,2026-03-16,Benito Juárez's birthday
+MX,2026-05-01,Labor Day
+MX,2026-09-16,Independence Day
+MX,2026-11-16,Revolution Day
+MX,2026-12-25,Christmas Day
+MX,2027-01-01,New Year's Day
+MX,2027-02-01,Constitution Day
+MX,2027-03-15,Benito Juárez's birthday
+MX,2027-05-01,Labor Day
+MX,2027-09-16,Independence Day
+MX,2027-11-15,Revolution Day
+MX,2027-12-25,Christmas Day
+MX,2028-01-01,New Year's Day
+MX,2028-02-07,Constitution Day
+MX,2028-03-20,Benito Juárez's birthday
+MX,2028-05-01,Labor Day
+MX,2028-09-16,Independence Day
+MX,2028-11-20,Revolution Day
+MX,2028-12-25,Christmas Day
+MX,2029-01-01,New Year's Day
+MX,2029-02-05,Constitution Day
+MX,2029-03-19,Benito Juárez's birthday
+MX,2029-05-01,Labor Day
+MX,2029-09-16,Independence Day
+MX,2029-11-19,Revolution Day
+MX,2029-12-25,Christmas Day
+MX,2030-01-01,New Year's Day
+MX,2030-02-04,Constitution Day
+MX,2030-03-18,Benito Juárez's birthday
+MX,2030-05-01,Labor Day
+MX,2030-09-16,Independence Day
+MX,2030-10-01,Change of Federal Government
+MX,2030-11-18,Revolution Day
+MX,2030-12-25,Christmas Day
+MX,2031-01-01,New Year's Day
+MX,2031-02-03,Constitution Day
+MX,2031-03-17,Benito Juárez's birthday
+MX,2031-05-01,Labor Day
+MX,2031-09-16,Independence Day
+MX,2031-11-17,Revolution Day
+MX,2031-12-25,Christmas Day
+PE,2021-01-01,New Year's Day
+PE,2021-04-01,Maundy Thursday
+PE,2021-04-02,Good Friday
+PE,2021-04-04,Easter Sunday
+PE,2021-05-01,Labor Day
+PE,2021-06-29,Saint Peter and Saint Paul's Day
+PE,2021-07-28,Independence Day
+PE,2021-07-29,Great Military Parade Day
+PE,2021-08-30,Rose of Lima Day
+PE,2021-10-08,Battle of Angamos Day
+PE,2021-11-01,All Saints' Day
+PE,2021-12-08,Immaculate Conception
+PE,2021-12-25,Christmas Day
+PE,2022-01-01,New Year's Day
+PE,2022-04-14,Maundy Thursday
+PE,2022-04-15,Good Friday
+PE,2022-04-17,Easter Sunday
+PE,2022-05-01,Labor Day
+PE,2022-06-29,Saint Peter and Saint Paul's Day
+PE,2022-07-28,Independence Day
+PE,2022-07-29,Great Military Parade Day
+PE,2022-08-06,Battle of Junín Day
+PE,2022-08-30,Rose of Lima Day
+PE,2022-10-08,Battle of Angamos Day
+PE,2022-11-01,All Saints' Day
+PE,2022-12-08,Immaculate Conception
+PE,2022-12-09,Battle of Ayacucho Day
+PE,2022-12-25,Christmas Day
+PE,2023-01-01,New Year's Day
+PE,2023-04-06,Maundy Thursday
+PE,2023-04-07,Good Friday
+PE,2023-04-09,Easter Sunday
+PE,2023-05-01,Labor Day
+PE,2023-06-29,Saint Peter and Saint Paul's Day
+PE,2023-07-23,Peruvian Air Force Day
+PE,2023-07-28,Independence Day
+PE,2023-07-29,Great Military Parade Day
+PE,2023-08-06,Battle of Junín Day
+PE,2023-08-30,Rose of Lima Day
+PE,2023-10-08,Battle of Angamos Day
+PE,2023-11-01,All Saints' Day
+PE,2023-12-08,Immaculate Conception
+PE,2023-12-09,Battle of Ayacucho Day
+PE,2023-12-25,Christmas Day
+PE,2024-01-01,New Year's Day
+PE,2024-03-28,Maundy Thursday
+PE,2024-03-29,Good Friday
+PE,2024-03-31,Easter Sunday
+PE,2024-05-01,Labor Day
+PE,2024-06-07,Battle of Arica and Flag Day
+PE,2024-06-29,Saint Peter and Saint Paul's Day
+PE,2024-07-23,Peruvian Air Force Day
+PE,2024-07-28,Independence Day
+PE,2024-07-29,Great Military Parade Day
+PE,2024-08-06,Battle of Junín Day
+PE,2024-08-30,Rose of Lima Day
+PE,2024-10-08,Battle of Angamos Day
+PE,2024-11-01,All Saints' Day
+PE,2024-12-08,Immaculate Conception
+PE,2024-12-09,Battle of Ayacucho Day
+PE,2024-12-25,Christmas Day
+PE,2025-01-01,New Year's Day
+PE,2025-04-17,Maundy Thursday
+PE,2025-04-18,Good Friday
+PE,2025-04-20,Easter Sunday
+PE,2025-05-01,Labor Day
+PE,2025-06-07,Battle of Arica and Flag Day
+PE,2025-06-29,Saint Peter and Saint Paul's Day
+PE,2025-07-23,Peruvian Air Force Day
+PE,2025-07-28,Independence Day
+PE,2025-07-29,Great Military Parade Day
+PE,2025-08-06,Battle of Junín Day
+PE,2025-08-30,Rose of Lima Day
+PE,2025-10-08,Battle of Angamos Day
+PE,2025-11-01,All Saints' Day
+PE,2025-12-08,Immaculate Conception
+PE,2025-12-09,Battle of Ayacucho Day
+PE,2025-12-25,Christmas Day
+PE,2026-01-01,New Year's Day
+PE,2026-04-02,Maundy Thursday
+PE,2026-04-03,Good Friday
+PE,2026-04-05,Easter Sunday
+PE,2026-05-01,Labor Day
+PE,2026-06-07,Battle of Arica and Flag Day
+PE,2026-06-29,Saint Peter and Saint Paul's Day
+PE,2026-07-23,Peruvian Air Force Day
+PE,2026-07-28,Independence Day
+PE,2026-07-29,Great Military Parade Day
+PE,2026-08-06,Battle of Junín Day
+PE,2026-08-30,Rose of Lima Day
+PE,2026-10-08,Battle of Angamos Day
+PE,2026-11-01,All Saints' Day
+PE,2026-12-08,Immaculate Conception
+PE,2026-12-09,Battle of Ayacucho Day
+PE,2026-12-25,Christmas Day
+PE,2027-01-01,New Year's Day
+PE,2027-03-25,Maundy Thursday
+PE,2027-03-26,Good Friday
+PE,2027-03-28,Easter Sunday
+PE,2027-05-01,Labor Day
+PE,2027-06-07,Battle of Arica and Flag Day
+PE,2027-06-29,Saint Peter and Saint Paul's Day
+PE,2027-07-23,Peruvian Air Force Day
+PE,2027-07-28,Independence Day
+PE,2027-07-29,Great Military Parade Day
+PE,2027-08-06,Battle of Junín Day
+PE,2027-08-30,Rose of Lima Day
+PE,2027-10-08,Battle of Angamos Day
+PE,2027-11-01,All Saints' Day
+PE,2027-12-08,Immaculate Conception
+PE,2027-12-09,Battle of Ayacucho Day
+PE,2027-12-25,Christmas Day
+PE,2028-01-01,New Year's Day
+PE,2028-04-13,Maundy Thursday
+PE,2028-04-14,Good Friday
+PE,2028-04-16,Easter Sunday
+PE,2028-05-01,Labor Day
+PE,2028-06-07,Battle of Arica and Flag Day
+PE,2028-06-29,Saint Peter and Saint Paul's Day
+PE,2028-07-23,Peruvian Air Force Day
+PE,2028-07-28,Independence Day
+PE,2028-07-29,Great Military Parade Day
+PE,2028-08-06,Battle of Junín Day
+PE,2028-08-30,Rose of Lima Day
+PE,2028-10-08,Battle of Angamos Day
+PE,2028-11-01,All Saints' Day
+PE,2028-12-08,Immaculate Conception
+PE,2028-12-09,Battle of Ayacucho Day
+PE,2028-12-25,Christmas Day
+PE,2029-01-01,New Year's Day
+PE,2029-03-29,Maundy Thursday
+PE,2029-03-30,Good Friday
+PE,2029-04-01,Easter Sunday
+PE,2029-05-01,Labor Day
+PE,2029-06-07,Battle of Arica and Flag Day
+PE,2029-06-29,Saint Peter and Saint Paul's Day
+PE,2029-07-23,Peruvian Air Force Day
+PE,2029-07-28,Independence Day
+PE,2029-07-29,Great Military Parade Day
+PE,2029-08-06,Battle of Junín Day
+PE,2029-08-30,Rose of Lima Day
+PE,2029-10-08,Battle of Angamos Day
+PE,2029-11-01,All Saints' Day
+PE,2029-12-08,Immaculate Conception
+PE,2029-12-09,Battle of Ayacucho Day
+PE,2029-12-25,Christmas Day
+PE,2030-01-01,New Year's Day
+PE,2030-04-18,Maundy Thursday
+PE,2030-04-19,Good Friday
+PE,2030-04-21,Easter Sunday
+PE,2030-05-01,Labor Day
+PE,2030-06-07,Battle of Arica and Flag Day
+PE,2030-06-29,Saint Peter and Saint Paul's Day
+PE,2030-07-23,Peruvian Air Force Day
+PE,2030-07-28,Independence Day
+PE,2030-07-29,Great Military Parade Day
+PE,2030-08-06,Battle of Junín Day
+PE,2030-08-30,Rose of Lima Day
+PE,2030-10-08,Battle of Angamos Day
+PE,2030-11-01,All Saints' Day
+PE,2030-12-08,Immaculate Conception
+PE,2030-12-09,Battle of Ayacucho Day
+PE,2030-12-25,Christmas Day
+PE,2031-01-01,New Year's Day
+PE,2031-04-10,Maundy Thursday
+PE,2031-04-11,Good Friday
+PE,2031-04-13,Easter Sunday
+PE,2031-05-01,Labor Day
+PE,2031-06-07,Battle of Arica and Flag Day
+PE,2031-06-29,Saint Peter and Saint Paul's Day
+PE,2031-07-23,Peruvian Air Force Day
+PE,2031-07-28,Independence Day
+PE,2031-07-29,Great Military Parade Day
+PE,2031-08-06,Battle of Junín Day
+PE,2031-08-30,Rose of Lima Day
+PE,2031-10-08,Battle of Angamos Day
+PE,2031-11-01,All Saints' Day
+PE,2031-12-08,Immaculate Conception
+PE,2031-12-09,Battle of Ayacucho Day
+PE,2031-12-25,Christmas Day
+UY,2021-01-01,New Year's Day
+UY,2021-05-01,Workers' Day
+UY,2021-07-18,Constitution Day
+UY,2021-08-25,Independence Declaration Day
+UY,2021-12-25,Family Day
+UY,2022-01-01,New Year's Day
+UY,2022-05-01,Workers' Day
+UY,2022-07-18,Constitution Day
+UY,2022-08-25,Independence Declaration Day
+UY,2022-12-25,Family Day
+UY,2023-01-01,New Year's Day
+UY,2023-05-01,Workers' Day
+UY,2023-07-18,Constitution Day
+UY,2023-08-25,Independence Declaration Day
+UY,2023-12-25,Family Day
+UY,2024-01-01,New Year's Day
+UY,2024-05-01,Workers' Day
+UY,2024-07-18,Constitution Day
+UY,2024-08-25,Independence Declaration Day
+UY,2024-12-25,Family Day
+UY,2025-01-01,New Year's Day
+UY,2025-05-01,Workers' Day
+UY,2025-07-18,Constitution Day
+UY,2025-08-25,Independence Declaration Day
+UY,2025-12-25,Family Day
+UY,2026-01-01,New Year's Day
+UY,2026-05-01,Workers' Day
+UY,2026-07-18,Constitution Day
+UY,2026-08-25,Independence Declaration Day
+UY,2026-12-25,Family Day
+UY,2027-01-01,New Year's Day
+UY,2027-05-01,Workers' Day
+UY,2027-07-18,Constitution Day
+UY,2027-08-25,Independence Declaration Day
+UY,2027-12-25,Family Day
+UY,2028-01-01,New Year's Day
+UY,2028-05-01,Workers' Day
+UY,2028-07-18,Constitution Day
+UY,2028-08-25,Independence Declaration Day
+UY,2028-12-25,Family Day
+UY,2029-01-01,New Year's Day
+UY,2029-05-01,Workers' Day
+UY,2029-07-18,Constitution Day
+UY,2029-08-25,Independence Declaration Day
+UY,2029-12-25,Family Day
+UY,2030-01-01,New Year's Day
+UY,2030-05-01,Workers' Day
+UY,2030-07-18,Constitution Day
+UY,2030-08-25,Independence Declaration Day
+UY,2030-12-25,Family Day
+UY,2031-01-01,New Year's Day
+UY,2031-05-01,Workers' Day
+UY,2031-07-18,Constitution Day
+UY,2031-08-25,Independence Declaration Day
+UY,2031-12-25,Family Day

@@ -1,0 +1,126 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint & format
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Ruff (lint)
+        run: ruff check .
+      - name: Ruff (format)
+        run: ruff format --check .
+
+  test:
+    name: Tests (${{ matrix.os }}, py${{ matrix.python-version }}, ${{ matrix.packages }} packages)
+    needs: lint
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+        packages: [newest]
+        include:
+          - os: windows-latest
+            python-version: "3.12"
+            packages: newest
+          - os: ubuntu-latest
+            python-version: "3.11"
+            packages: oldest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Go back to the oldest packages that pyproject.toml allows
+        if: matrix.packages == 'oldest'
+        run: pip install duckdb==1.2.0 pandas==2.2.0 numpy==1.26.0 matplotlib==3.8.0 xlsxwriter==3.1.0
+      - name: Pytest with coverage
+        run: pytest --cov --cov-report=term-missing --cov-report=xml
+      - name: Upload coverage report
+        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.12'
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-xml
+          path: coverage.xml
+
+  database:
+    name: Full database, documentation and cross-check
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Build the published database
+        run: planning-db build
+      - name: Run the data checks
+        run: planning-db check
+      - name: Compare the documentation with the database
+        run: planning-db docs --check
+      - name: Compare the views with two other projects
+        run: |
+          pip install "enrollment-scenario-forecast @ git+https://github.com/josuebernalr49-source/enrollment-scenario-forecast@v1.0.0"
+          pip install "workforce-capacity-planner @ git+https://github.com/josuebernalr49-source/workforce-capacity-planner@v1.0.0"
+          python scripts/cross_check.py
+
+  demo:
+    name: End-to-end demo
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Run the demo with a small network
+        run: planning-db demo --out output/demo
+      - name: Check the outputs exist
+        run: |
+          test -s output/demo/planning.duckdb
+          test -s output/demo/case/budget_2027_en.xlsx
+          test -s output/demo/case/budget-2027.md
+          test -s output/demo/site/catalog.json
+      - name: Upload the case
+        uses: actions/upload-artifact@v7
+        with:
+          name: demo-case
+          path: output/demo/case
